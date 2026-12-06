@@ -1,0 +1,21 @@
+# Build outputs
+build/
+out/
+*.dll
+*.pdb
+*.exe
+*.zip
+
+# Local notes, research and tools that are not needed to build
+docs/
+design/
+tools/
+dist/
+*.log
+
+# OS / editor noise
+.vs/
+.vscode/
+*.user
+.DS_Store
+Thumbs.db

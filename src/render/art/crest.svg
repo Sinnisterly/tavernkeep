@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs>
+    <linearGradient id="pipe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#f4f6f8"/><stop offset=".35" stop-color="#9aa1a9"/><stop offset=".6" stop-color="#d9dde1"/><stop offset="1" stop-color="#555b62"/>
+    </linearGradient>
+    <linearGradient id="goldg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#fffbe0"/><stop offset=".35" stop-color="#f3d27a"/><stop offset=".65" stop-color="#b88a2a"/><stop offset="1" stop-color="#6a4a10"/>
+    </linearGradient>
+    <radialGradient id="sky" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#8a5ad0"/><stop offset=".6" stop-color="#3a1f72"/><stop offset="1" stop-color="#170b33"/></radialGradient>
+    <linearGradient id="mugwood" x1="0%" x2="100%"><stop offset="0" stop-color="#4a2a10"/><stop offset=".35" stop-color="#b07a40"/><stop offset=".6" stop-color="#8a5a2c"/><stop offset="1" stop-color="#3a200b"/></linearGradient>
+    <linearGradient id="band" x1="0%" x2="100%"><stop offset="0" stop-color="#5b6168"/><stop offset=".3" stop-color="#eef1f3"/><stop offset=".7" stop-color="#8a9097"/><stop offset="1" stop-color="#3f444a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffb040" stop-opacity="0"/></radialGradient>
+  </defs>
+    <rect width="100" height="100" fill="url(#sky)"/>
+    <circle cx="50" cy="46" r="40" fill="url(#glow)"/>
+    <path d="M50 14 L60 30 L50 40 L40 30 Z" fill="#9ff0ff" stroke="#0d3a52" stroke-width="2" opacity=".85"/>
+    <path d="M50 14 L60 30 L50 26 Z" fill="#e9fdff" opacity=".8"/>
+    <path d="M66 46 Q84 46 84 62 Q84 78 66 78" fill="none" stroke="#16181b" stroke-width="11"/>
+    <path d="M66 46 Q84 46 84 62 Q84 78 66 78" fill="none" stroke="url(#band)" stroke-width="6"/>
+    <path d="M28 40 H70 L67 88 H31 Z" fill="url(#mugwood)" stroke="#16181b" stroke-width="3"/>
+    <path d="M40 42 V86 M50 42 V87 M60 42 V86" stroke="#3a200b" stroke-width="1.5" opacity=".6"/>
+    <rect x="27" y="50" width="44" height="6" fill="url(#band)" stroke="#16181b" stroke-width="1.5"/>
+    <rect x="29" y="74" width="40" height="6" fill="url(#band)" stroke="#16181b" stroke-width="1.5"/>
+    <path d="M25 42 Q24 32 33 33 Q35 25 44 28 Q50 22 57 28 Q66 25 68 33 Q76 33 74 42 Z" fill="#fffdf2" stroke="#16181b" stroke-width="3"/>
+    <path d="M66 42 Q68 50 64 54" fill="none" stroke="#fffdf2" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="36" cy="35" r="3" fill="#fff" opacity=".9"/>
+  </svg>

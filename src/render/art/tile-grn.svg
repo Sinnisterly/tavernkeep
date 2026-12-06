@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 44 44"><defs>
+    <linearGradient id="pipe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#f4f6f8"/><stop offset=".35" stop-color="#9aa1a9"/><stop offset=".6" stop-color="#d9dde1"/><stop offset="1" stop-color="#555b62"/>
+    </linearGradient>
+    <linearGradient id="goldg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#fffbe0"/><stop offset=".35" stop-color="#f3d27a"/><stop offset=".65" stop-color="#b88a2a"/><stop offset="1" stop-color="#6a4a10"/>
+    </linearGradient>
+    <radialGradient id="sky" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#8a5ad0"/><stop offset=".6" stop-color="#3a1f72"/><stop offset="1" stop-color="#170b33"/></radialGradient>
+    <linearGradient id="mugwood" x1="0%" x2="100%"><stop offset="0" stop-color="#4a2a10"/><stop offset=".35" stop-color="#b07a40"/><stop offset=".6" stop-color="#8a5a2c"/><stop offset="1" stop-color="#3a200b"/></linearGradient>
+    <linearGradient id="band" x1="0%" x2="100%"><stop offset="0" stop-color="#5b6168"/><stop offset=".3" stop-color="#eef1f3"/><stop offset=".7" stop-color="#8a9097"/><stop offset="1" stop-color="#3f444a"/></linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe9a0" stop-opacity=".9"/><stop offset="1" stop-color="#ffb040" stop-opacity="0"/></radialGradient>
+  </defs>
+<radialGradient id="tf" gradientUnits="userSpaceOnUse" cx="22" cy="15.4" r="36.1">
+  <stop offset="0" stop-color="#ddff9a"/><stop offset=".75" stop-color="#46a21a"/><stop offset="1" stop-color="#46a21a"/></radialGradient>
+<linearGradient id="ts" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset=".7" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></linearGradient>
+<rect x="0" y="0" width="44" height="44" rx="7" fill="url(#tf)"/>
+<rect x="0" y="0" width="44" height="44" rx="7" fill="url(#ts)"/>
+<rect x="1" y="1" width="42" height="42" rx="6" fill="none" stroke="#ffffff" stroke-opacity=".35" stroke-width="2"/></svg>
